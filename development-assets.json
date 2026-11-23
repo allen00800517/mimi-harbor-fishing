@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-23T09:39:37.601Z",
-  "bytes": 121167328,
+  "generatedAt": "2026-11-23T11:40:00.742Z",
+  "bytes": 121245858,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -1093,6 +1093,26 @@
     {
       "path": "assets/offshore-v1/panorama.webp",
       "bytes": 185276
+    },
+    {
+      "path": "assets/paper-v1/card-mid.webp",
+      "bytes": 11552
+    },
+    {
+      "path": "assets/paper-v1/card-top.webp",
+      "bytes": 19658
+    },
+    {
+      "path": "assets/paper-v1/slip.webp",
+      "bytes": 22406
+    },
+    {
+      "path": "assets/paper-v1/tab-off.webp",
+      "bytes": 9940
+    },
+    {
+      "path": "assets/paper-v1/tab-on.webp",
+      "bytes": 14974
     },
     {
       "path": "assets/reef-v1/panorama.webp",
