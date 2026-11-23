@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-17T12:06:47.535Z",
-  "bytes": 120844408,
+  "generatedAt": "2026-11-23T09:39:37.601Z",
+  "bytes": 121167328,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -1217,6 +1217,30 @@
     {
       "path": "assets/shop-ui-v1/signs/notes-glow.webp",
       "bytes": 14150
+    },
+    {
+      "path": "assets/stamps-v1/accept.webp",
+      "bytes": 52650
+    },
+    {
+      "path": "assets/stamps-v1/deliver.webp",
+      "bytes": 57026
+    },
+    {
+      "path": "assets/stamps-v1/depart.webp",
+      "bytes": 62408
+    },
+    {
+      "path": "assets/stamps-v1/fish.webp",
+      "bytes": 68430
+    },
+    {
+      "path": "assets/stamps-v1/pause.webp",
+      "bytes": 29246
+    },
+    {
+      "path": "assets/stamps-v1/report.webp",
+      "bytes": 53160
     },
     {
       "path": "assets/status/ios-status-icons.svg",
