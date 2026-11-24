@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-23T11:40:00.742Z",
-  "bytes": 121245858,
+  "generatedAt": "2026-11-23T12:14:41.763Z",
+  "bytes": 121440632,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -1137,6 +1137,34 @@
     {
       "path": "assets/report-shore-v1/harbor-sand.webp",
       "bytes": 209878
+    },
+    {
+      "path": "assets/second-round-v1/crank.webp",
+      "bytes": 27956
+    },
+    {
+      "path": "assets/second-round-v1/mash.webp",
+      "bytes": 30982
+    },
+    {
+      "path": "assets/second-round-v1/shout-mash.webp",
+      "bytes": 27328
+    },
+    {
+      "path": "assets/second-round-v1/shout-numbers.webp",
+      "bytes": 26942
+    },
+    {
+      "path": "assets/second-round-v1/shout-reel.webp",
+      "bytes": 29466
+    },
+    {
+      "path": "assets/second-round-v1/shout-timing.webp",
+      "bytes": 24522
+    },
+    {
+      "path": "assets/second-round-v1/shout-trace.webp",
+      "bytes": 27578
     },
     {
       "path": "assets/shop-scenes-v1/1A.webp",
