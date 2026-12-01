@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T08:49:44.419Z",
-  "bytes": 121440632,
+  "generatedAt": "2026-12-01T09:29:36.605Z",
+  "bytes": 121562892,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -529,6 +529,18 @@
     {
       "path": "assets/fish-v1/utsubo-light-v1.webp",
       "bytes": 108244
+    },
+    {
+      "path": "assets/grade-v1/seal-1.webp",
+      "bytes": 43042
+    },
+    {
+      "path": "assets/grade-v1/seal-2.webp",
+      "bytes": 35892
+    },
+    {
+      "path": "assets/grade-v1/seal-3.webp",
+      "bytes": 43326
     },
     {
       "path": "assets/heroine-poses-v2.png",
