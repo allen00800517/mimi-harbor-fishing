@@ -158,7 +158,8 @@ async function showHome() {
   // 2026-10-29: the cover extended upward with sky to about 9:20 (original pixels untouched, source-media/title-tall-v1), so a
   // tall iPhone shows the whole harbour instead of cropping its sides; shorter screens crop the added sky first.
   const bg = imageRequest('./art/title-background-tall.webp', '夏日日本港町與魚市場，女主角準備進店買魚。', 'art');
-  const title = imageRequest('../story-opening-v1/art/title-transparent.webp', 'ミーミーの 買い出しラッシュ！魚屋篇', 'logo');
+  // v127: title-logo-v2 = the same logo with the stray second eye on the left fish painted out (originals untouched).
+  const title = imageRequest('./art/title-logo-v2.webp', 'ミーミーの 買い出しラッシュ！魚屋篇', 'logo');
   // Decoration has a bounded fallback. A failed splash cannot
   // prevent START or delay a cold title indefinitely.
   const water = reducedMotion ? [] : [imageRequest('./art/title-flow-splash-v1.webp', '', '')];

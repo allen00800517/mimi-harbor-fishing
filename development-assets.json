@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T10:37:17.346Z",
-  "bytes": 121808246,
+  "generatedAt": "2026-12-01T13:56:06.530Z",
+  "bytes": 122192270,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -1585,6 +1585,10 @@
     {
       "path": "materials/story-opening-v2/art/title-flow-splash-v1.webp",
       "bytes": 578560
+    },
+    {
+      "path": "materials/story-opening-v2/art/title-logo-v2.webp",
+      "bytes": 384024
     },
     {
       "path": "materials/story-opening-v2/audio/bucket-impact-a.wav",
