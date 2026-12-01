@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T09:29:36.605Z",
-  "bytes": 121562892,
+  "generatedAt": "2026-12-01T10:37:17.346Z",
+  "bytes": 121808246,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -1405,6 +1405,42 @@
     {
       "path": "assets/underwater-turn-v1/page-04.webp",
       "bytes": 20644
+    },
+    {
+      "path": "assets/words-v1/beautiful.webp",
+      "bytes": 32438
+    },
+    {
+      "path": "assets/words-v1/early.webp",
+      "bytes": 22030
+    },
+    {
+      "path": "assets/words-v1/escaped.webp",
+      "bytes": 30298
+    },
+    {
+      "path": "assets/words-v1/landed.webp",
+      "bytes": 28884
+    },
+    {
+      "path": "assets/words-v1/last.webp",
+      "bytes": 28640
+    },
+    {
+      "path": "assets/words-v1/late.webp",
+      "bytes": 22494
+    },
+    {
+      "path": "assets/words-v1/nice.webp",
+      "bytes": 25676
+    },
+    {
+      "path": "assets/words-v1/push.webp",
+      "bytes": 23740
+    },
+    {
+      "path": "assets/words-v1/snapped.webp",
+      "bytes": 31154
     },
     {
       "path": "materials/cast-study-wide-v4-crisp/native-cast.mp4",
