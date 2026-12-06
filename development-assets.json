@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T10:57:31.000Z",
-  "bytes": 122486360,
+  "generatedAt": "2026-12-06T13:12:08.330Z",
+  "bytes": 122581290,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -1256,7 +1256,7 @@
     },
     {
       "path": "assets/shop-ui-v1/chart-v3/map-tall.webp",
-      "bytes": 220140
+      "bytes": 315070
     },
     {
       "path": "assets/shop-ui-v1/chart-v3/note.webp",
