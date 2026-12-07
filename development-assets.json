@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T07:05:41.340Z",
-  "bytes": 122658710,
+  "generatedAt": "2026-12-07T10:26:59.972Z",
+  "bytes": 123464212,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -1143,12 +1143,36 @@
       "bytes": 166888
     },
     {
+      "path": "assets/report-panorama-v1/offshore-cool.webp",
+      "bytes": 123018
+    },
+    {
+      "path": "assets/report-panorama-v1/offshore-deep.webp",
+      "bytes": 116734
+    },
+    {
+      "path": "assets/report-panorama-v1/reef-warm.webp",
+      "bytes": 194432
+    },
+    {
       "path": "assets/report-shore-v1/harbor-estuary.webp",
       "bytes": 241402
     },
     {
       "path": "assets/report-shore-v1/harbor-sand.webp",
       "bytes": 209878
+    },
+    {
+      "path": "assets/report-shore-v1/offshore-cool.webp",
+      "bytes": 104324
+    },
+    {
+      "path": "assets/report-shore-v1/offshore-deep.webp",
+      "bytes": 104090
+    },
+    {
+      "path": "assets/report-shore-v1/reef-warm.webp",
+      "bytes": 162904
     },
     {
       "path": "assets/second-round-v1/crank.webp",
