@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T18:31:42.237Z",
-  "bytes": 122790078,
+  "generatedAt": "2026-12-08T10:38:22.290Z",
+  "bytes": 131931924,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -68,7 +68,7 @@
     },
     {
       "path": "assets/audio-v7/actions.wav",
-      "bytes": 5146836
+      "bytes": 5422020
     },
     {
       "path": "assets/bobber.png",
@@ -592,11 +592,7 @@
     },
     {
       "path": "assets/mobile-loading-v1/ainame-struggle-v1/body.webp",
-      "bytes": 781166
-    },
-    {
-      "path": "assets/mobile-loading-v1/ainame-struggle-v1/effect.webp",
-      "bytes": 242178
+      "bytes": 1089338
     },
     {
       "path": "assets/mobile-loading-v1/aji-struggle-v2/page-01.webp",
@@ -612,11 +608,7 @@
     },
     {
       "path": "assets/mobile-loading-v1/anago-struggle-v1/body.webp",
-      "bytes": 722186
-    },
-    {
-      "path": "assets/mobile-loading-v1/anago-struggle-v1/effect.webp",
-      "bytes": 69472
+      "bytes": 817198
     },
     {
       "path": "assets/mobile-loading-v1/anglerfish-struggle-v1/body.webp",
@@ -627,12 +619,12 @@
       "bytes": 343700
     },
     {
-      "path": "assets/mobile-loading-v1/bora-struggle-v1/body.webp",
-      "bytes": 545730
+      "path": "assets/mobile-loading-v1/bluetang-struggle-v1/body.webp",
+      "bytes": 1234074
     },
     {
-      "path": "assets/mobile-loading-v1/bora-struggle-v1/effect.webp",
-      "bytes": 543526
+      "path": "assets/mobile-loading-v1/bora-struggle-v1/body.webp",
+      "bytes": 1208692
     },
     {
       "path": "assets/mobile-loading-v1/breach-sea.webp",
@@ -647,6 +639,10 @@
       "bytes": 758310
     },
     {
+      "path": "assets/mobile-loading-v1/butterflyfish-struggle-v1/body.webp",
+      "bytes": 1043248
+    },
+    {
       "path": "assets/mobile-loading-v1/chef-cast-crisp-v1/cast-00.webp",
       "bytes": 465210
     },
@@ -659,28 +655,24 @@
       "bytes": 503318
     },
     {
-      "path": "assets/mobile-loading-v1/dorome-struggle-v1/body.webp",
-      "bytes": 790276
+      "path": "assets/mobile-loading-v1/clownfish-struggle-v1/body.webp",
+      "bytes": 1148368
     },
     {
-      "path": "assets/mobile-loading-v1/dorome-struggle-v1/effect.webp",
-      "bytes": 81660
+      "path": "assets/mobile-loading-v1/cobia-struggle-v1/body.webp",
+      "bytes": 1018252
+    },
+    {
+      "path": "assets/mobile-loading-v1/dorome-struggle-v1/body.webp",
+      "bytes": 896914
     },
     {
       "path": "assets/mobile-loading-v1/flounder-struggle-v1/body.webp",
-      "bytes": 804554
-    },
-    {
-      "path": "assets/mobile-loading-v1/flounder-struggle-v1/effect.webp",
-      "bytes": 1216568
+      "bytes": 2254346
     },
     {
       "path": "assets/mobile-loading-v1/goatfish-struggle-v1/body.webp",
-      "bytes": 547606
-    },
-    {
-      "path": "assets/mobile-loading-v1/goatfish-struggle-v1/effect.webp",
-      "bytes": 1296690
+      "bytes": 2095042
     },
     {
       "path": "assets/mobile-loading-v1/hammerhead-struggle-v1/body.webp",
@@ -700,27 +692,15 @@
     },
     {
       "path": "assets/mobile-loading-v1/isaki-struggle-v1/body.webp",
-      "bytes": 799268
-    },
-    {
-      "path": "assets/mobile-loading-v1/isaki-struggle-v1/effect.webp",
-      "bytes": 155738
+      "bytes": 1003966
     },
     {
       "path": "assets/mobile-loading-v1/ishidai-struggle-v1/body.webp",
-      "bytes": 1037226
-    },
-    {
-      "path": "assets/mobile-loading-v1/ishidai-struggle-v1/effect.webp",
-      "bytes": 360658
+      "bytes": 1491176
     },
     {
       "path": "assets/mobile-loading-v1/iwashi-struggle-v1/body.webp",
-      "bytes": 619032
-    },
-    {
-      "path": "assets/mobile-loading-v1/iwashi-struggle-v1/effect.webp",
-      "bytes": 141662
+      "bytes": 804442
     },
     {
       "path": "assets/mobile-loading-v1/kanpachi-struggle-v1/body.webp",
@@ -732,11 +712,7 @@
     },
     {
       "path": "assets/mobile-loading-v1/kasago-struggle-v1/body.webp",
-      "bytes": 964710
-    },
-    {
-      "path": "assets/mobile-loading-v1/kasago-struggle-v1/effect.webp",
-      "bytes": 53670
+      "bytes": 1059728
     },
     {
       "path": "assets/mobile-loading-v1/katsuo-struggle-v1/body.webp",
@@ -748,35 +724,19 @@
     },
     {
       "path": "assets/mobile-loading-v1/kawahagi-struggle-v1/body.webp",
-      "bytes": 827872
-    },
-    {
-      "path": "assets/mobile-loading-v1/kawahagi-struggle-v1/effect.webp",
-      "bytes": 81502
+      "bytes": 943950
     },
     {
       "path": "assets/mobile-loading-v1/kijihata-struggle-v1/body.webp",
-      "bytes": 862944
-    },
-    {
-      "path": "assets/mobile-loading-v1/kijihata-struggle-v1/effect.webp",
-      "bytes": 28658
+      "bytes": 916172
     },
     {
       "path": "assets/mobile-loading-v1/kurodai-struggle-v1/body.webp",
-      "bytes": 804914
-    },
-    {
-      "path": "assets/mobile-loading-v1/kurodai-struggle-v1/effect.webp",
-      "bytes": 1284848
+      "bytes": 2360454
     },
     {
       "path": "assets/mobile-loading-v1/lionfish-struggle-v1/body.webp",
-      "bytes": 1307600
-    },
-    {
-      "path": "assets/mobile-loading-v1/lionfish-struggle-v1/effect.webp",
-      "bytes": 300708
+      "bytes": 1686766
     },
     {
       "path": "assets/mobile-loading-v1/madai-struggle-v1/body-01.webp",
@@ -804,11 +764,7 @@
     },
     {
       "path": "assets/mobile-loading-v1/managatsuo-struggle-v1/body.webp",
-      "bytes": 651448
-    },
-    {
-      "path": "assets/mobile-loading-v1/managatsuo-struggle-v1/effect.webp",
-      "bytes": 409208
+      "bytes": 1154046
     },
     {
       "path": "assets/mobile-loading-v1/mobile-atlases-v1/flow-catch/catch-00.webp",
@@ -892,43 +848,27 @@
     },
     {
       "path": "assets/mobile-loading-v1/octopus-struggle-v1/body.webp",
-      "bytes": 2205392
-    },
-    {
-      "path": "assets/mobile-loading-v1/octopus-struggle-v1/effect.webp",
-      "bytes": 1753758
+      "bytes": 4466522
     },
     {
       "path": "assets/mobile-loading-v1/puffer-struggle-v1/body.webp",
-      "bytes": 1748798
-    },
-    {
-      "path": "assets/mobile-loading-v1/puffer-struggle-v1/effect.webp",
-      "bytes": 115098
+      "bytes": 1872724
     },
     {
       "path": "assets/mobile-loading-v1/rabbitfish-struggle-v1/body.webp",
-      "bytes": 682478
-    },
-    {
-      "path": "assets/mobile-loading-v1/rabbitfish-struggle-v1/effect.webp",
-      "bytes": 164020
+      "bytes": 896296
     },
     {
       "path": "assets/mobile-loading-v1/saba-struggle-v1/body.webp",
-      "bytes": 478366
-    },
-    {
-      "path": "assets/mobile-loading-v1/saba-struggle-v1/effect.webp",
-      "bytes": 935682
+      "bytes": 1584516
     },
     {
       "path": "assets/mobile-loading-v1/sajori-struggle-v1/body.webp",
-      "bytes": 452996
+      "bytes": 895968
     },
     {
-      "path": "assets/mobile-loading-v1/sajori-struggle-v1/effect.webp",
-      "bytes": 362210
+      "path": "assets/mobile-loading-v1/sanma-struggle-v1/body.webp",
+      "bytes": 1186418
     },
     {
       "path": "assets/mobile-loading-v1/shimaaji-struggle-v1/body.webp",
@@ -940,35 +880,19 @@
     },
     {
       "path": "assets/mobile-loading-v1/shirogisu-struggle-v1/body.webp",
-      "bytes": 535318
-    },
-    {
-      "path": "assets/mobile-loading-v1/shirogisu-struggle-v1/effect.webp",
-      "bytes": 1378888
+      "bytes": 2173092
     },
     {
       "path": "assets/mobile-loading-v1/shiroguchi-struggle-v1/body.webp",
-      "bytes": 565724
-    },
-    {
-      "path": "assets/mobile-loading-v1/shiroguchi-struggle-v1/effect.webp",
-      "bytes": 571852
+      "bytes": 1263202
     },
     {
       "path": "assets/mobile-loading-v1/shiromebaru-struggle-v1/body.webp",
-      "bytes": 923380
-    },
-    {
-      "path": "assets/mobile-loading-v1/shiromebaru-struggle-v1/effect.webp",
-      "bytes": 260638
+      "bytes": 1259570
     },
     {
       "path": "assets/mobile-loading-v1/squid-struggle-v1/body.webp",
-      "bytes": 1183414
-    },
-    {
-      "path": "assets/mobile-loading-v1/squid-struggle-v1/effect.webp",
-      "bytes": 707034
+      "bytes": 2040408
     },
     {
       "path": "assets/mobile-loading-v1/summer-sun-video-v1/end.webp",
@@ -988,11 +912,7 @@
     },
     {
       "path": "assets/mobile-loading-v1/suzuki-struggle-v1/body.webp",
-      "bytes": 584464
-    },
-    {
-      "path": "assets/mobile-loading-v1/suzuki-struggle-v1/effect.webp",
-      "bytes": 496660
+      "bytes": 1193114
     },
     {
       "path": "assets/mobile-loading-v1/tobiuo-struggle-v1/body.webp",
@@ -1012,27 +932,15 @@
     },
     {
       "path": "assets/mobile-loading-v1/umitanago-struggle-v1/body.webp",
-      "bytes": 843112
-    },
-    {
-      "path": "assets/mobile-loading-v1/umitanago-struggle-v1/effect.webp",
-      "bytes": 704234
+      "bytes": 1712774
     },
     {
       "path": "assets/mobile-loading-v1/unagi-struggle-v1/body.webp",
-      "bytes": 772514
-    },
-    {
-      "path": "assets/mobile-loading-v1/unagi-struggle-v1/effect.webp",
-      "bytes": 219426
+      "bytes": 1054270
     },
     {
       "path": "assets/mobile-loading-v1/utsubo-struggle-v1/body.webp",
-      "bytes": 849564
-    },
-    {
-      "path": "assets/mobile-loading-v1/utsubo-struggle-v1/effect.webp",
-      "bytes": 34468
+      "bytes": 904382
     },
     {
       "path": "assets/music-v1/catch-normal.mp3",
