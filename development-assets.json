@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T10:38:22.290Z",
-  "bytes": 131931924,
+  "generatedAt": "2026-12-08T12:53:56.308Z",
+  "bytes": 138608918,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -68,7 +68,7 @@
     },
     {
       "path": "assets/audio-v7/actions.wav",
-      "bytes": 5422020
+      "bytes": 5811570
     },
     {
       "path": "assets/bobber.png",
@@ -607,6 +607,10 @@
       "bytes": 248846
     },
     {
+      "path": "assets/mobile-loading-v1/albacore-struggle-v1/body.webp",
+      "bytes": 1010926
+    },
+    {
       "path": "assets/mobile-loading-v1/anago-struggle-v1/body.webp",
       "bytes": 817198
     },
@@ -729,6 +733,10 @@
     {
       "path": "assets/mobile-loading-v1/kijihata-struggle-v1/body.webp",
       "bytes": 916172
+    },
+    {
+      "path": "assets/mobile-loading-v1/kinmedai-struggle-v1/body.webp",
+      "bytes": 1181266
     },
     {
       "path": "assets/mobile-loading-v1/kurodai-struggle-v1/body.webp",
@@ -871,6 +879,10 @@
       "bytes": 1186418
     },
     {
+      "path": "assets/mobile-loading-v1/sawara-struggle-v1/body.webp",
+      "bytes": 994016
+    },
+    {
       "path": "assets/mobile-loading-v1/shimaaji-struggle-v1/body.webp",
       "bytes": 901536
     },
@@ -915,12 +927,20 @@
       "bytes": 1193114
     },
     {
+      "path": "assets/mobile-loading-v1/tachiuo-struggle-v1/body.webp",
+      "bytes": 847934
+    },
+    {
       "path": "assets/mobile-loading-v1/tobiuo-struggle-v1/body.webp",
       "bytes": 970042
     },
     {
       "path": "assets/mobile-loading-v1/tobiuo-struggle-v1/effect.webp",
       "bytes": 348152
+    },
+    {
+      "path": "assets/mobile-loading-v1/tuna-struggle-v1/body.webp",
+      "bytes": 2253302
     },
     {
       "path": "assets/mobile-loading-v1/ui-action-button.webp",
