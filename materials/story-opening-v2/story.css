@@ -48,3 +48,5 @@ html:not(.review-mode) #progress{display:none}
 @media(prefers-reduced-motion:reduce){.tap-gate img{animation:none}}
 /* Tall cover (sky added on top): keep the bottom anchored so shorter screens lose added sky, never the harbour. */
 .art.title-art{object-position:50% 100%}
+/* 2026-12-22 海洋的暗號: under START, only where no shop save exists yet (the shop has its own 存檔 button) */
+.title-restore{display:block;margin:12px auto 0;border-radius:999px;padding:7px 16px;min-height:44px;font-size:13px}.title-restore[hidden]{display:none}
