@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T14:09:47.512Z",
-  "bytes": 155406852,
+  "generatedAt": "2026-12-22T14:34:56.986Z",
+  "bytes": 154719158,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -819,18 +819,6 @@
       "bytes": 252798
     },
     {
-      "path": "assets/mobile-loading-v1/mobile-atlases-v1/flow-catch/catch-03.webp",
-      "bytes": 259048
-    },
-    {
-      "path": "assets/mobile-loading-v1/mobile-atlases-v1/flow-catch/catch-04.webp",
-      "bytes": 261936
-    },
-    {
-      "path": "assets/mobile-loading-v1/mobile-atlases-v1/flow-catch/catch-05.webp",
-      "bytes": 225516
-    },
-    {
       "path": "assets/mobile-loading-v1/mobile-atlases-v1/flow-reel/reel-00.webp",
       "bytes": 237134
     },
@@ -841,30 +829,6 @@
     {
       "path": "assets/mobile-loading-v1/mobile-atlases-v1/flow-reel/reel-02.webp",
       "bytes": 238904
-    },
-    {
-      "path": "assets/mobile-loading-v1/mobile-atlases-v1/flow-splash-v1/page-01.webp",
-      "bytes": 94996
-    },
-    {
-      "path": "assets/mobile-loading-v1/mobile-atlases-v1/flow-splash-v1/page-02.webp",
-      "bytes": 235478
-    },
-    {
-      "path": "assets/mobile-loading-v1/mobile-atlases-v1/flow-splash-v1/page-03.webp",
-      "bytes": 307644
-    },
-    {
-      "path": "assets/mobile-loading-v1/mobile-atlases-v1/flow-splash-v1/page-04.webp",
-      "bytes": 227080
-    },
-    {
-      "path": "assets/mobile-loading-v1/mobile-atlases-v1/flow-splash-v1/page-05.webp",
-      "bytes": 200514
-    },
-    {
-      "path": "assets/mobile-loading-v1/mobile-atlases-v1/flow-splash-v1/page-06.webp",
-      "bytes": 145706
     },
     {
       "path": "assets/mobile-loading-v1/moorish-struggle-v1/body.webp",
@@ -945,6 +909,10 @@
     {
       "path": "assets/mobile-loading-v1/shiromebaru-struggle-v1/body.webp",
       "bytes": 1259570
+    },
+    {
+      "path": "assets/mobile-loading-v1/splash-v2.webp",
+      "bytes": 1134368
     },
     {
       "path": "assets/mobile-loading-v1/squid-struggle-v1/body.webp",
@@ -1171,26 +1139,6 @@
       "bytes": 30982
     },
     {
-      "path": "assets/second-round-v1/shout-mash.webp",
-      "bytes": 27328
-    },
-    {
-      "path": "assets/second-round-v1/shout-numbers.webp",
-      "bytes": 26942
-    },
-    {
-      "path": "assets/second-round-v1/shout-reel.webp",
-      "bytes": 29466
-    },
-    {
-      "path": "assets/second-round-v1/shout-timing.webp",
-      "bytes": 24522
-    },
-    {
-      "path": "assets/second-round-v1/shout-trace.webp",
-      "bytes": 27578
-    },
-    {
       "path": "assets/shop-scenes-v1/1A.webp",
       "bytes": 160464
     },
@@ -1331,30 +1279,6 @@
       "bytes": 14150
     },
     {
-      "path": "assets/stamps-v1/accept.webp",
-      "bytes": 52650
-    },
-    {
-      "path": "assets/stamps-v1/deliver.webp",
-      "bytes": 57026
-    },
-    {
-      "path": "assets/stamps-v1/depart.webp",
-      "bytes": 62408
-    },
-    {
-      "path": "assets/stamps-v1/fish.webp",
-      "bytes": 68430
-    },
-    {
-      "path": "assets/stamps-v1/pause.webp",
-      "bytes": 29246
-    },
-    {
-      "path": "assets/stamps-v1/report.webp",
-      "bytes": 53160
-    },
-    {
       "path": "assets/status/ios-status-icons.svg",
       "bytes": 2765
     },
@@ -1383,116 +1307,28 @@
       "bytes": 266424
     },
     {
-      "path": "assets/underwater-actions-v1/A-hover-01.webp",
-      "bytes": 13202
+      "path": "assets/ui-sheets-v1/stamps.webp",
+      "bytes": 392868
     },
     {
-      "path": "assets/underwater-actions-v1/A-hover-02.webp",
-      "bytes": 19206
-    },
-    {
-      "path": "assets/underwater-actions-v1/A-hover-03.webp",
-      "bytes": 20340
-    },
-    {
-      "path": "assets/underwater-actions-v1/A-hover-04.webp",
-      "bytes": 18252
-    },
-    {
-      "path": "assets/underwater-actions-v1/A-hover-05.webp",
-      "bytes": 18908
-    },
-    {
-      "path": "assets/underwater-actions-v1/A-hover-06.webp",
-      "bytes": 19066
-    },
-    {
-      "path": "assets/underwater-actions-v1/B-peck-01.webp",
-      "bytes": 21220
-    },
-    {
-      "path": "assets/underwater-actions-v1/B-peck-02.webp",
-      "bytes": 21352
+      "path": "assets/ui-sheets-v1/words.webp",
+      "bytes": 455694
     },
     {
       "path": "assets/underwater-actions-v1/C-tail-flick-01.webp",
       "bytes": 24762
     },
     {
-      "path": "assets/underwater-silhouette-v2/page-01.webp",
-      "bytes": 33286
+      "path": "assets/underwater-v3/swim.webp",
+      "bytes": 195316
     },
     {
-      "path": "assets/underwater-silhouette-v2/page-02.webp",
-      "bytes": 34868
+      "path": "assets/underwater-v3/turn.webp",
+      "bytes": 76368
     },
     {
-      "path": "assets/underwater-silhouette-v2/page-03.webp",
-      "bytes": 34938
-    },
-    {
-      "path": "assets/underwater-silhouette-v2/page-04.webp",
-      "bytes": 33318
-    },
-    {
-      "path": "assets/underwater-silhouette-v2/page-05.webp",
-      "bytes": 34332
-    },
-    {
-      "path": "assets/underwater-silhouette-v2/page-06.webp",
-      "bytes": 30300
-    },
-    {
-      "path": "assets/underwater-turn-v1/page-01.webp",
-      "bytes": 23532
-    },
-    {
-      "path": "assets/underwater-turn-v1/page-02.webp",
-      "bytes": 15814
-    },
-    {
-      "path": "assets/underwater-turn-v1/page-03.webp",
-      "bytes": 15232
-    },
-    {
-      "path": "assets/underwater-turn-v1/page-04.webp",
-      "bytes": 20644
-    },
-    {
-      "path": "assets/words-v1/beautiful.webp",
-      "bytes": 32438
-    },
-    {
-      "path": "assets/words-v1/early.webp",
-      "bytes": 22030
-    },
-    {
-      "path": "assets/words-v1/escaped.webp",
-      "bytes": 30298
-    },
-    {
-      "path": "assets/words-v1/landed.webp",
-      "bytes": 28884
-    },
-    {
-      "path": "assets/words-v1/last.webp",
-      "bytes": 28640
-    },
-    {
-      "path": "assets/words-v1/late.webp",
-      "bytes": 22494
-    },
-    {
-      "path": "assets/words-v1/nice.webp",
-      "bytes": 25676
-    },
-    {
-      "path": "assets/words-v1/push.webp",
-      "bytes": 23740
-    },
-    {
-      "path": "assets/words-v1/snapped.webp",
-      "bytes": 31154
+      "path": "assets/underwater-v3/wait.webp",
+      "bytes": 147530
     },
     {
       "path": "materials/cast-study-wide-v4-crisp/native-cast.mp4",
