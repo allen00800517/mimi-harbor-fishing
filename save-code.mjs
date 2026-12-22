@@ -9,6 +9,7 @@ import {FIRST_VISIT_KEY} from './first-visit.mjs';
 export const CODE_SPECIES=['aji','saba','octopus','madai','flounder','squid','puffer','tuna','mahi','ray','hammerhead','oarfish','kasago','kawahagi','ishidai','iwashi','katsuo','buri','kurodai','kijihata','tachiuo','suzuki','isaki','sawara','shirogisu','dorome','shiromebaru','ainame','kanpachi','shimaaji','bora','umitanago','utsubo','lionfish','aoriika','kouika','tobiuo','sailfish','sunfish','kinmedai','sajori','anago','managatsuo','shiroguchi','goatfish','rabbitfish','clownfish','bluetang','moorish','butterflyfish','damselfish','batfish','sanma','cobia','albacore','swordfish','blueshark','threadfish','anglerfish','chimaera','unagi'];
 export const CODE_MISSIONS=['M01','M02','M03','D01','D02','D03','T01','T02','T03'];
 export const CODE_SCENES=['intro','reef','first-top','offshore','buddy'];
+export const CODE_JUNK=['boot','can','umbrella','bottle','cat','gold'];
 export const SAVE_KEY='cherry-normal-mode-v1',COPIED_KEY='cherry-save-code-copied-v1',BEFORE_KEY='cherry-save-before-restore-v1',REMIND_EVERY=10;
 const PREFIX='MIMI2',AZ='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz',CHARS=[0,2,3,5,6,7,9,10,11];
 function toText(bytes){let out='';for(let i=0;i<bytes.length;i+=8){const part=bytes.slice(i,i+8);let n=0n,s='';for(const b of part)n=n*256n+BigInt(b);for(let k=0;k<CHARS[part.length];k++){s=AZ[Number(n%62n)]+s;n/=62n;}out+=s;}return out;}
@@ -25,6 +26,8 @@ export function encodeSave(save,at=Date.now()){
  for(const id of CODE_MISSIONS){const r=save.records[id]??{accepted:false,claimed:0,progress:[],distinct:[]};put(r.claimed*2+(r.accepted?1:0));put(r.progress.length);r.progress.forEach((n,i)=>{put(n);const d=r.distinct[i]??[];put(d.length);d.forEach(s=>put(CODE_SPECIES.indexOf(s)));});}
  put(CODE_MISSIONS.indexOf(save.activeDelivery)+1);put(CODE_MISSIONS.indexOf(save.activeTrial)+1);
  put((save.scenes??[]).reduce((n,s)=>n+(CODE_SCENES.includes(s)?2**CODE_SCENES.indexOf(s):0),0));
+ // v142: 怪東西 follow only when there are any; readers before v142 stop at the scenes and ignore them.
+ if(CODE_JUNK.some(id=>int(save.junk?.[id]))){put(CODE_JUNK.length);for(const id of CODE_JUNK)put(save.junk?.[id]);}
  const total=b.length+6,out=[total>>8,total&255,...b],sum=crc(out);
  return PREFIX+toText([...out,sum>>>24,sum>>>16&255,sum>>>8&255,sum&255]);
 }
@@ -46,6 +49,7 @@ export function decodeSave(text){
  for(let i=0,n=get();i<n;i++){const id=name(CODE_MISSIONS,i),head=get(),r={accepted:head%2===1,claimed:Math.floor(head/2),progress:[],distinct:[]};for(let k=0,m=get();k<m;k++){r.progress.push(get());r.distinct.push(Array.from({length:get()},()=>name(CODE_SPECIES,get())));}save.records[id]=r;}
  const d=get(),t=get(),s=get();if(d)save.activeDelivery=name(CODE_MISSIONS,d-1);if(t)save.activeTrial=name(CODE_MISSIONS,t-1);
  save.scenes=CODE_SCENES.filter((_,i)=>Math.floor(s/2**i)%2);save.deliveryCount=summarize(save).deliveries;
+ if(p<data.length){const junk={};for(let i=0,n=get();i<n;i++){const count=get();if(count&&CODE_JUNK[i])junk[CODE_JUNK[i]]=count;}if(Object.keys(junk).length)save.junk=junk;}
  return {at,save};
 }
 export function summarize(save){const fish=save?.journal?.fish??{},records=save?.records??{};return {found:Object.values(fish).filter(f=>f?.count>0).length,deliveries:Object.entries(records).reduce((n,[id,r])=>n+(id[0]==='T'?0:int(r?.claimed)),0)};}

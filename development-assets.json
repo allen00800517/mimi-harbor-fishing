@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T12:39:06.154Z",
-  "bytes": 154730672,
+  "generatedAt": "2026-12-22T14:09:47.512Z",
+  "bytes": 155406852,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -591,8 +591,12 @@
       "bytes": 53341
     },
     {
-      "path": "assets/items-v1/takoyaki.webp",
-      "bytes": 130884
+      "path": "assets/items-v1/dishes.webp",
+      "bytes": 137404
+    },
+    {
+      "path": "assets/items-v1/junk.webp",
+      "bytes": 280756
     },
     {
       "path": "assets/mobile-loading-v1/ainame-struggle-v1/body.webp",
@@ -1075,6 +1079,10 @@
       "bytes": 51386
     },
     {
+      "path": "assets/offshore-v1/breach-sea.webp",
+      "bytes": 185202
+    },
+    {
       "path": "assets/offshore-v1/deck.webp",
       "bytes": 128226
     },
@@ -1101,6 +1109,10 @@
     {
       "path": "assets/paper-v1/tab-on.webp",
       "bytes": 14974
+    },
+    {
+      "path": "assets/reef-v1/breach-sea.webp",
+      "bytes": 203702
     },
     {
       "path": "assets/reef-v1/panorama.webp",
