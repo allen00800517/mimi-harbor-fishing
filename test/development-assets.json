@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T21:09:06.479Z",
-  "bytes": 170267676,
+  "generatedAt": "2026-12-22T23:16:44.476Z",
+  "bytes": 227835146,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -68,7 +68,7 @@
     },
     {
       "path": "assets/audio-v7/actions.wav",
-      "bytes": 6609782
+      "bytes": 8276760
     },
     {
       "path": "assets/bobber.png",
@@ -227,28 +227,12 @@
       "bytes": 289416
     },
     {
-      "path": "assets/fish-v1/akamanbo.webp",
-      "bytes": 267124
-    },
-    {
-      "path": "assets/fish-v1/akamutsu.webp",
-      "bytes": 159026
-    },
-    {
       "path": "assets/fish-v1/albacore-polished-v1.webp",
       "bytes": 109654
     },
     {
-      "path": "assets/fish-v1/amago.webp",
-      "bytes": 129592
-    },
-    {
       "path": "assets/fish-v1/anago.webp",
       "bytes": 76270
-    },
-    {
-      "path": "assets/fish-v1/angelfish.webp",
-      "bytes": 230738
     },
     {
       "path": "assets/fish-v1/anglerfish.webp",
@@ -257,10 +241,6 @@
     {
       "path": "assets/fish-v1/aoriika.webp",
       "bytes": 164254
-    },
-    {
-      "path": "assets/fish-v1/ayu.webp",
-      "bytes": 129562
     },
     {
       "path": "assets/fish-v1/batfish-light-v1.webp",
@@ -277,10 +257,6 @@
     {
       "path": "assets/fish-v1/bora.webp",
       "bytes": 92304
-    },
-    {
-      "path": "assets/fish-v1/budai.webp",
-      "bytes": 180836
     },
     {
       "path": "assets/fish-v1/buri.webp",
@@ -399,10 +375,6 @@
       "bytes": 78608
     },
     {
-      "path": "assets/fish-v1/chinanago.webp",
-      "bytes": 72032
-    },
-    {
       "path": "assets/fish-v1/clownfish-light-v1.webp",
       "bytes": 146994
     },
@@ -411,16 +383,8 @@
       "bytes": 90242
     },
     {
-      "path": "assets/fish-v1/daiouika.webp",
-      "bytes": 258026
-    },
-    {
       "path": "assets/fish-v1/damselfish.webp",
       "bytes": 155552
-    },
-    {
-      "path": "assets/fish-v1/demenigisu.webp",
-      "bytes": 130400
     },
     {
       "path": "assets/fish-v1/dorome.webp",
@@ -435,36 +399,8 @@
       "bytes": 89320
     },
     {
-      "path": "assets/fish-v1/gt.webp",
-      "bytes": 142266
-    },
-    {
-      "path": "assets/fish-v1/gusokumushi.webp",
-      "bytes": 209192
-    },
-    {
-      "path": "assets/fish-v1/hakkaku.webp",
-      "bytes": 178794
-    },
-    {
-      "path": "assets/fish-v1/hakofugu.webp",
-      "bytes": 159002
-    },
-    {
       "path": "assets/fish-v1/hammerhead.webp",
       "bytes": 80356
-    },
-    {
-      "path": "assets/fish-v1/hokke.webp",
-      "bytes": 130052
-    },
-    {
-      "path": "assets/fish-v1/hotei.webp",
-      "bytes": 162420
-    },
-    {
-      "path": "assets/fish-v1/houraieso.webp",
-      "bytes": 107270
     },
     {
       "path": "assets/fish-v1/isaki.webp",
@@ -475,16 +411,8 @@
       "bytes": 113306
     },
     {
-      "path": "assets/fish-v1/iwana.webp",
-      "bytes": 128834
-    },
-    {
       "path": "assets/fish-v1/iwashi.webp",
       "bytes": 199048
-    },
-    {
-      "path": "assets/fish-v1/kajika.webp",
-      "bytes": 150382
     },
     {
       "path": "assets/fish-v1/kanpachi.webp",
@@ -535,32 +463,8 @@
       "bytes": 108748
     },
     {
-      "path": "assets/fish-v1/manta.webp",
-      "bytes": 164856
-    },
-    {
-      "path": "assets/fish-v1/mendako.webp",
-      "bytes": 219122
-    },
-    {
-      "path": "assets/fish-v1/mitsukurizame.webp",
-      "bytes": 85014
-    },
-    {
       "path": "assets/fish-v1/moorish-light-v1.webp",
       "bytes": 162546
-    },
-    {
-      "path": "assets/fish-v1/namazu.webp",
-      "bytes": 95354
-    },
-    {
-      "path": "assets/fish-v1/napoleon.webp",
-      "bytes": 210242
-    },
-    {
-      "path": "assets/fish-v1/nijimasu.webp",
-      "bytes": 171880
     },
     {
       "path": "assets/fish-v1/oarfish.webp",
@@ -569,26 +473,6 @@
     {
       "path": "assets/fish-v1/octopus-still-v2.webp",
       "bytes": 559722
-    },
-    {
-      "path": "assets/fish-v1/ohyo.webp",
-      "bytes": 152998
-    },
-    {
-      "path": "assets/fish-v1/oikawa.webp",
-      "bytes": 129288
-    },
-    {
-      "path": "assets/fish-v1/ookami.webp",
-      "bytes": 154298
-    },
-    {
-      "path": "assets/fish-v1/oosanshouuo.webp",
-      "bytes": 136138
-    },
-    {
-      "path": "assets/fish-v1/picasso.webp",
-      "bytes": 162158
     },
     {
       "path": "assets/fish-v1/puffer.webp",
@@ -615,10 +499,6 @@
       "bytes": 53748
     },
     {
-      "path": "assets/fish-v1/sake.webp",
-      "bytes": 127452
-    },
-    {
       "path": "assets/fish-v1/sanma.webp",
       "bytes": 62440
     },
@@ -643,16 +523,8 @@
       "bytes": 132720
     },
     {
-      "path": "assets/fish-v1/shishamo.webp",
-      "bytes": 93280
-    },
-    {
       "path": "assets/fish-v1/squid.webp",
       "bytes": 113322
-    },
-    {
-      "path": "assets/fish-v1/sujiara.webp",
-      "bytes": 163464
     },
     {
       "path": "assets/fish-v1/sunfish-light-v1.webp",
@@ -671,18 +543,6 @@
       "bytes": 110254
     },
     {
-      "path": "assets/fish-v1/takasago.webp",
-      "bytes": 114836
-    },
-    {
-      "path": "assets/fish-v1/tara.webp",
-      "bytes": 150880
-    },
-    {
-      "path": "assets/fish-v1/tarabagani.webp",
-      "bytes": 298934
-    },
-    {
       "path": "assets/fish-v1/threadfish.webp",
       "bytes": 152072
     },
@@ -695,10 +555,6 @@
       "bytes": 100342
     },
     {
-      "path": "assets/fish-v1/ugui.webp",
-      "bytes": 132382
-    },
-    {
       "path": "assets/fish-v1/umitanago.webp",
       "bytes": 115536
     },
@@ -709,10 +565,6 @@
     {
       "path": "assets/fish-v1/utsubo-light-v1.webp",
       "bytes": 108244
-    },
-    {
-      "path": "assets/fish-v1/yamame.webp",
-      "bytes": 127486
     },
     {
       "path": "assets/grade-v1/crowns.webp",
@@ -799,12 +651,28 @@
       "bytes": 248846
     },
     {
+      "path": "assets/mobile-loading-v1/akamanbo-struggle-v1/body.webp",
+      "bytes": 2090756
+    },
+    {
+      "path": "assets/mobile-loading-v1/akamutsu-struggle-v1/body.webp",
+      "bytes": 1628168
+    },
+    {
       "path": "assets/mobile-loading-v1/albacore-struggle-v1/body.webp",
       "bytes": 1010926
     },
     {
+      "path": "assets/mobile-loading-v1/amago-struggle-v1/body.webp",
+      "bytes": 1427924
+    },
+    {
       "path": "assets/mobile-loading-v1/anago-struggle-v1/body.webp",
       "bytes": 817198
+    },
+    {
+      "path": "assets/mobile-loading-v1/angelfish-struggle-v1/body.webp",
+      "bytes": 2392422
     },
     {
       "path": "assets/mobile-loading-v1/anglerfish-struggle-v1/body.webp",
@@ -817,6 +685,10 @@
     {
       "path": "assets/mobile-loading-v1/aoriika-struggle-v1/body.webp",
       "bytes": 1667960
+    },
+    {
+      "path": "assets/mobile-loading-v1/ayu-struggle-v1/body.webp",
+      "bytes": 1251814
     },
     {
       "path": "assets/mobile-loading-v1/batfish-struggle-v1/body.webp",
@@ -837,6 +709,10 @@
     {
       "path": "assets/mobile-loading-v1/breach-sea.webp",
       "bytes": 147522
+    },
+    {
+      "path": "assets/mobile-loading-v1/budai-struggle-v1/body.webp",
+      "bytes": 1952450
     },
     {
       "path": "assets/mobile-loading-v1/buri-struggle-v1/body.webp",
@@ -867,6 +743,10 @@
       "bytes": 960260
     },
     {
+      "path": "assets/mobile-loading-v1/chinanago-struggle-v1/body.webp",
+      "bytes": 1429126
+    },
+    {
       "path": "assets/mobile-loading-v1/clownfish-struggle-v1/body.webp",
       "bytes": 1148368
     },
@@ -875,8 +755,16 @@
       "bytes": 1018252
     },
     {
+      "path": "assets/mobile-loading-v1/daiouika-struggle-v1/body.webp",
+      "bytes": 2183138
+    },
+    {
       "path": "assets/mobile-loading-v1/damselfish-struggle-v1/body.webp",
       "bytes": 1652578
+    },
+    {
+      "path": "assets/mobile-loading-v1/demenigisu-struggle-v1/body.webp",
+      "bytes": 1270284
     },
     {
       "path": "assets/mobile-loading-v1/dorome-struggle-v1/body.webp",
@@ -889,6 +777,22 @@
     {
       "path": "assets/mobile-loading-v1/goatfish-struggle-v1/body.webp",
       "bytes": 2095042
+    },
+    {
+      "path": "assets/mobile-loading-v1/gt-struggle-v1/body.webp",
+      "bytes": 2457934
+    },
+    {
+      "path": "assets/mobile-loading-v1/gusokumushi-struggle-v1/body.webp",
+      "bytes": 1451078
+    },
+    {
+      "path": "assets/mobile-loading-v1/hakkaku-struggle-v1/body.webp",
+      "bytes": 1859896
+    },
+    {
+      "path": "assets/mobile-loading-v1/hakofugu-struggle-v1/body.webp",
+      "bytes": 1293654
     },
     {
       "path": "assets/mobile-loading-v1/hammerhead-struggle-v1/body.webp",
@@ -907,6 +811,18 @@
       "bytes": 251136
     },
     {
+      "path": "assets/mobile-loading-v1/hokke-struggle-v1/body.webp",
+      "bytes": 1632998
+    },
+    {
+      "path": "assets/mobile-loading-v1/hotei-struggle-v1/body.webp",
+      "bytes": 1443398
+    },
+    {
+      "path": "assets/mobile-loading-v1/houraieso-struggle-v1/body.webp",
+      "bytes": 1336448
+    },
+    {
       "path": "assets/mobile-loading-v1/isaki-struggle-v1/body.webp",
       "bytes": 1003966
     },
@@ -915,8 +831,16 @@
       "bytes": 1491176
     },
     {
+      "path": "assets/mobile-loading-v1/iwana-struggle-v1/body.webp",
+      "bytes": 1657336
+    },
+    {
       "path": "assets/mobile-loading-v1/iwashi-struggle-v1/body.webp",
       "bytes": 804442
+    },
+    {
+      "path": "assets/mobile-loading-v1/kajika-struggle-v1/body.webp",
+      "bytes": 1192788
     },
     {
       "path": "assets/mobile-loading-v1/kanpachi-struggle-v1/body.webp",
@@ -991,6 +915,18 @@
       "bytes": 1154046
     },
     {
+      "path": "assets/mobile-loading-v1/manta-struggle-v1/body.webp",
+      "bytes": 2253332
+    },
+    {
+      "path": "assets/mobile-loading-v1/mendako-struggle-v1/body.webp",
+      "bytes": 1743732
+    },
+    {
+      "path": "assets/mobile-loading-v1/mitsukurizame-struggle-v1/body.webp",
+      "bytes": 1050404
+    },
+    {
       "path": "assets/mobile-loading-v1/mobile-atlases-v1/flow-catch/catch-00.webp",
       "bytes": 237480
     },
@@ -1019,6 +955,18 @@
       "bytes": 1327304
     },
     {
+      "path": "assets/mobile-loading-v1/namazu-struggle-v1/body.webp",
+      "bytes": 1345750
+    },
+    {
+      "path": "assets/mobile-loading-v1/napoleon-struggle-v1/body.webp",
+      "bytes": 2262798
+    },
+    {
+      "path": "assets/mobile-loading-v1/nijimasu-struggle-v1/body.webp",
+      "bytes": 1842474
+    },
+    {
       "path": "assets/mobile-loading-v1/oarfish-struggle-v1/body.webp",
       "bytes": 915994
     },
@@ -1043,6 +991,26 @@
       "bytes": 4466522
     },
     {
+      "path": "assets/mobile-loading-v1/ohyo-struggle-v1/body.webp",
+      "bytes": 2059764
+    },
+    {
+      "path": "assets/mobile-loading-v1/oikawa-struggle-v1/body.webp",
+      "bytes": 1512370
+    },
+    {
+      "path": "assets/mobile-loading-v1/ookami-struggle-v1/body.webp",
+      "bytes": 1379798
+    },
+    {
+      "path": "assets/mobile-loading-v1/oosanshouuo-struggle-v1/body.webp",
+      "bytes": 1298154
+    },
+    {
+      "path": "assets/mobile-loading-v1/picasso-struggle-v1/body.webp",
+      "bytes": 1624128
+    },
+    {
       "path": "assets/mobile-loading-v1/puffer-struggle-v1/body.webp",
       "bytes": 1872724
     },
@@ -1065,6 +1033,10 @@
     {
       "path": "assets/mobile-loading-v1/sajori-struggle-v1/body.webp",
       "bytes": 895968
+    },
+    {
+      "path": "assets/mobile-loading-v1/sake-struggle-v1/body.webp",
+      "bytes": 2062252
     },
     {
       "path": "assets/mobile-loading-v1/sanma-struggle-v1/body.webp",
@@ -1095,12 +1067,20 @@
       "bytes": 1259570
     },
     {
+      "path": "assets/mobile-loading-v1/shishamo-struggle-v1/body.webp",
+      "bytes": 1234682
+    },
+    {
       "path": "assets/mobile-loading-v1/splash-v2.webp",
       "bytes": 1134368
     },
     {
       "path": "assets/mobile-loading-v1/squid-struggle-v1/body.webp",
       "bytes": 2040408
+    },
+    {
+      "path": "assets/mobile-loading-v1/sujiara-struggle-v1/body.webp",
+      "bytes": 1949260
     },
     {
       "path": "assets/mobile-loading-v1/summer-sun-video-v1/end.webp",
@@ -1131,6 +1111,18 @@
       "bytes": 847934
     },
     {
+      "path": "assets/mobile-loading-v1/takasago-struggle-v1/body.webp",
+      "bytes": 1667096
+    },
+    {
+      "path": "assets/mobile-loading-v1/tara-struggle-v1/body.webp",
+      "bytes": 1327874
+    },
+    {
+      "path": "assets/mobile-loading-v1/tarabagani-struggle-v1/body.webp",
+      "bytes": 2142132
+    },
+    {
       "path": "assets/mobile-loading-v1/threadfish-struggle-v1/body.webp",
       "bytes": 1913606
     },
@@ -1145,6 +1137,10 @@
     {
       "path": "assets/mobile-loading-v1/tuna-struggle-v1/body.webp",
       "bytes": 2253302
+    },
+    {
+      "path": "assets/mobile-loading-v1/ugui-struggle-v1/body.webp",
+      "bytes": 1383130
     },
     {
       "path": "assets/mobile-loading-v1/ui-action-button.webp",
@@ -1165,6 +1161,10 @@
     {
       "path": "assets/mobile-loading-v1/utsubo-struggle-v1/body.webp",
       "bytes": 904382
+    },
+    {
+      "path": "assets/mobile-loading-v1/yamame-struggle-v1/body.webp",
+      "bytes": 1625360
     },
     {
       "path": "assets/music-v1/catch-normal.mp3",
