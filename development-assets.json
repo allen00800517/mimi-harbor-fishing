@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T11:45:52.216Z",
-  "bytes": 154617086,
+  "generatedAt": "2026-12-22T12:39:06.154Z",
+  "bytes": 154730672,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -529,6 +529,10 @@
     {
       "path": "assets/fish-v1/utsubo-light-v1.webp",
       "bytes": 108244
+    },
+    {
+      "path": "assets/grade-v1/crowns.webp",
+      "bytes": 113586
     },
     {
       "path": "assets/grade-v1/seal-1.webp",

@@ -4,13 +4,13 @@ import {FIRST_VISIT_KEY} from './first-visit.mjs';
 // The whole shop save becomes one string of letters and digits the player keeps in Notes or LINE. It is read again on the
 // title screen (new phone) or in the shop. Shared by the React shop and the plain title page, sheet included.
 //
-// Text: MIMI1 + base62. Bytes: total length (2), varints, CRC-32 (4). No punctuation, because Notes and LINE rewrite it.
+// Text: MIMI2 + base62 (MIMI1, v140, had no smallest size and is still read). Bytes: total length (2), varints, CRC-32 (4). No punctuation, because Notes and LINE rewrite it.
 // The three lists are the order used inside a code: only ever ADD AT THE END, or older codes would be read wrongly.
 export const CODE_SPECIES=['aji','saba','octopus','madai','flounder','squid','puffer','tuna','mahi','ray','hammerhead','oarfish','kasago','kawahagi','ishidai','iwashi','katsuo','buri','kurodai','kijihata','tachiuo','suzuki','isaki','sawara','shirogisu','dorome','shiromebaru','ainame','kanpachi','shimaaji','bora','umitanago','utsubo','lionfish','aoriika','kouika','tobiuo','sailfish','sunfish','kinmedai','sajori','anago','managatsuo','shiroguchi','goatfish','rabbitfish','clownfish','bluetang','moorish','butterflyfish','damselfish','batfish','sanma','cobia','albacore','swordfish','blueshark','threadfish','anglerfish','chimaera','unagi'];
 export const CODE_MISSIONS=['M01','M02','M03','D01','D02','D03','T01','T02','T03'];
 export const CODE_SCENES=['intro','reef','first-top','offshore','buddy'];
 export const SAVE_KEY='cherry-normal-mode-v1',COPIED_KEY='cherry-save-code-copied-v1',BEFORE_KEY='cherry-save-before-restore-v1',REMIND_EVERY=10;
-const PREFIX='MIMI1',AZ='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz',CHARS=[0,2,3,5,6,7,9,10,11];
+const PREFIX='MIMI2',AZ='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz',CHARS=[0,2,3,5,6,7,9,10,11];
 function toText(bytes){let out='';for(let i=0;i<bytes.length;i+=8){const part=bytes.slice(i,i+8);let n=0n,s='';for(const b of part)n=n*256n+BigInt(b);for(let k=0;k<CHARS[part.length];k++){s=AZ[Number(n%62n)]+s;n/=62n;}out+=s;}return out;}
 function toBytes(text){const out=[];for(let i=0;i<text.length;i+=11){const part=text.slice(i,i+11),size=CHARS.indexOf(part.length);if(size<1)throw Error('short');let n=0n;for(const c of part)n=n*62n+BigInt(AZ.indexOf(c));const block=[];for(let k=0;k<size;k++){block.unshift(Number(n%256n));n/=256n;}if(n)throw Error('typo');out.push(...block);}return out;}
 function crc(bytes){let c=~0;for(const b of bytes){c^=b;for(let k=0;k<8;k++)c=c>>>1^(c&1?0xEDB88320:0);}return ~c>>>0;}
@@ -20,7 +20,7 @@ export function encodeSave(save,at=Date.now()){
  const b=[],put=n=>{n=int(n);while(n>127){b.push(n%128+128);n=Math.floor(n/128);}b.push(n);};
  put(at/60000);put(save.revision);put(save.lastSequence);
  put(CODE_SPECIES.length);
- for(const id of CODE_SPECIES){const f=save.journal.fish[id];put(f?.count);if(int(f?.count)){put(Math.round((f.best||0)*10));put(Math.min(100,Math.round(f.bestAccuracy||0))+101*int(f.bestGrade));}}
+ for(const id of CODE_SPECIES){const f=save.journal.fish[id];put(f?.count);if(int(f?.count)){put(Math.round((f.best||0)*10));put(Math.min(100,Math.round(f.bestAccuracy||0))+101*int(f.bestGrade));put(Math.round((f.smallest||0)*10));}}
  put(CODE_MISSIONS.length);
  for(const id of CODE_MISSIONS){const r=save.records[id]??{accepted:false,claimed:0,progress:[],distinct:[]};put(r.claimed*2+(r.accepted?1:0));put(r.progress.length);r.progress.forEach((n,i)=>{put(n);const d=r.distinct[i]??[];put(d.length);d.forEach(s=>put(CODE_SPECIES.indexOf(s)));});}
  put(CODE_MISSIONS.indexOf(save.activeDelivery)+1);put(CODE_MISSIONS.indexOf(save.activeTrial)+1);
@@ -32,7 +32,7 @@ export function encodeSave(save,at=Date.now()){
 export function decodeSave(text){
  const flat=String(text).normalize('NFKC'),start=flat.search(/MIMI\d/);
  if(start<0)throw Error('找不到暗號。請把整段都貼上，開頭是 MIMI。');
- if(flat[start+4]!=='1')throw Error('這串暗號來自比較新的版本，請先重新整理遊戲再試。');
+ const format=Number(flat[start+4]);if(format<1||format>2)throw Error('這串暗號來自比較新的版本，請先重新整理遊戲再試。');
  // Line breaks inside the code are fine; the first other character ends it.
  const body=flat.slice(start+5).match(/^[0-9A-Za-z\s\u200b]*/)[0].replace(/[\s\u200b]/g,'');
  const cut='暗號少了一段，請重新複製整段。',typo='暗號有地方不對，請重新複製整段。';
@@ -42,7 +42,7 @@ export function decodeSave(text){
  let p=2;const get=()=>{let n=0,m=1,x;do{if(p>=data.length)throw Error(typo);x=data[p++];n+=(x&127)*m;m*=128;}while(x>127);return n;},name=(list,i)=>{if(list[i]===undefined)throw Error('這串暗號來自比較新的版本，請先重新整理遊戲再試。');return list[i];};
  const at=get()*60000,save={version:1,revision:get(),lastSequence:get(),journal:{version:2,fish:{},recipes:[]},records:{},activeDelivery:null,activeTrial:null,deliveryCount:0,scenes:[]};
  for(const id of CODE_SPECIES)save.journal.fish[id]={count:0,best:0,bestAccuracy:0};
- for(let i=0,n=get();i<n;i++){const count=get();if(!count)continue;const f=save.journal.fish[name(CODE_SPECIES,i)];f.count=count;f.best=get()/10;const q=get();f.bestAccuracy=q%101;if(q>=101)f.bestGrade=Math.floor(q/101);}
+ for(let i=0,n=get();i<n;i++){const count=get();if(!count)continue;const f=save.journal.fish[name(CODE_SPECIES,i)];f.count=count;f.best=get()/10;const q=get();f.bestAccuracy=q%101;if(q>=101)f.bestGrade=Math.floor(q/101);if(format>=2){const small=get();if(small)f.smallest=small/10;}}
  for(let i=0,n=get();i<n;i++){const id=name(CODE_MISSIONS,i),head=get(),r={accepted:head%2===1,claimed:Math.floor(head/2),progress:[],distinct:[]};for(let k=0,m=get();k<m;k++){r.progress.push(get());r.distinct.push(Array.from({length:get()},()=>name(CODE_SPECIES,get())));}save.records[id]=r;}
  const d=get(),t=get(),s=get();if(d)save.activeDelivery=name(CODE_MISSIONS,d-1);if(t)save.activeTrial=name(CODE_MISSIONS,t-1);
  save.scenes=CODE_SCENES.filter((_,i)=>Math.floor(s/2**i)%2);save.deliveryCount=summarize(save).deliveries;
