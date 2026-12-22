@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T10:03:46.086Z",
-  "bytes": 146375036,
+  "generatedAt": "2026-12-22T10:51:11.728Z",
+  "bytes": 154617086,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -68,7 +68,7 @@
     },
     {
       "path": "assets/audio-v7/actions.wav",
-      "bytes": 6145848
+      "bytes": 6609782
     },
     {
       "path": "assets/bobber.png",
@@ -631,6 +631,10 @@
       "bytes": 1555738
     },
     {
+      "path": "assets/mobile-loading-v1/blueshark-lunge-v1/body.webp",
+      "bytes": 1003346
+    },
+    {
       "path": "assets/mobile-loading-v1/bluetang-struggle-v1/body.webp",
       "bytes": 1234074
     },
@@ -665,6 +669,10 @@
     {
       "path": "assets/mobile-loading-v1/chef-cast-crisp-v1/cast-02.webp",
       "bytes": 503318
+    },
+    {
+      "path": "assets/mobile-loading-v1/chimaera-struggle-v1/body.webp",
+      "bytes": 960260
     },
     {
       "path": "assets/mobile-loading-v1/clownfish-struggle-v1/body.webp",
@@ -887,8 +895,16 @@
       "bytes": 896296
     },
     {
+      "path": "assets/mobile-loading-v1/ray-struggle-v1/body.webp",
+      "bytes": 1172748
+    },
+    {
       "path": "assets/mobile-loading-v1/saba-struggle-v1/body.webp",
       "bytes": 1584516
+    },
+    {
+      "path": "assets/mobile-loading-v1/sailfish-struggle-v1/body.webp",
+      "bytes": 1659920
     },
     {
       "path": "assets/mobile-loading-v1/sajori-struggle-v1/body.webp",
@@ -947,8 +963,16 @@
       "bytes": 1193114
     },
     {
+      "path": "assets/mobile-loading-v1/swordfish-struggle-v1/body.webp",
+      "bytes": 1068236
+    },
+    {
       "path": "assets/mobile-loading-v1/tachiuo-struggle-v1/body.webp",
       "bytes": 847934
+    },
+    {
+      "path": "assets/mobile-loading-v1/threadfish-struggle-v1/body.webp",
+      "bytes": 1913606
     },
     {
       "path": "assets/mobile-loading-v1/tobiuo-struggle-v1/body.webp",
