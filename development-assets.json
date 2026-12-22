@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T06:01:08.763Z",
-  "bytes": 138608918,
+  "generatedAt": "2026-12-22T10:03:46.086Z",
+  "bytes": 146375036,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -68,7 +68,7 @@
     },
     {
       "path": "assets/audio-v7/actions.wav",
-      "bytes": 5811570
+      "bytes": 6145848
     },
     {
       "path": "assets/bobber.png",
@@ -623,6 +623,14 @@
       "bytes": 343700
     },
     {
+      "path": "assets/mobile-loading-v1/aoriika-struggle-v1/body.webp",
+      "bytes": 1667960
+    },
+    {
+      "path": "assets/mobile-loading-v1/batfish-struggle-v1/body.webp",
+      "bytes": 1555738
+    },
+    {
       "path": "assets/mobile-loading-v1/bluetang-struggle-v1/body.webp",
       "bytes": 1234074
     },
@@ -665,6 +673,10 @@
     {
       "path": "assets/mobile-loading-v1/cobia-struggle-v1/body.webp",
       "bytes": 1018252
+    },
+    {
+      "path": "assets/mobile-loading-v1/damselfish-struggle-v1/body.webp",
+      "bytes": 1652578
     },
     {
       "path": "assets/mobile-loading-v1/dorome-struggle-v1/body.webp",
@@ -737,6 +749,10 @@
     {
       "path": "assets/mobile-loading-v1/kinmedai-struggle-v1/body.webp",
       "bytes": 1181266
+    },
+    {
+      "path": "assets/mobile-loading-v1/kouika-struggle-v1/body.webp",
+      "bytes": 1228260
     },
     {
       "path": "assets/mobile-loading-v1/kurodai-struggle-v1/body.webp",
@@ -833,6 +849,10 @@
     {
       "path": "assets/mobile-loading-v1/mobile-atlases-v1/flow-splash-v1/page-06.webp",
       "bytes": 145706
+    },
+    {
+      "path": "assets/mobile-loading-v1/moorish-struggle-v1/body.webp",
+      "bytes": 1327304
     },
     {
       "path": "assets/mobile-loading-v1/oarfish-struggle-v1/body.webp",
