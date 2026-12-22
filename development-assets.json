@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T16:51:26.611Z",
-  "bytes": 155188638,
+  "generatedAt": "2026-12-22T18:39:32.067Z",
+  "bytes": 156122226,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -652,7 +652,7 @@
     },
     {
       "path": "assets/mobile-loading-v1/breach-sea.webp",
-      "bytes": 231296
+      "bytes": 147522
     },
     {
       "path": "assets/mobile-loading-v1/buri-struggle-v1/body.webp",
@@ -716,7 +716,7 @@
     },
     {
       "path": "assets/mobile-loading-v1/harbor-background-solo-v2.webp",
-      "bytes": 155430
+      "bytes": 194702
     },
     {
       "path": "assets/mobile-loading-v1/harbor-background.webp",
@@ -852,7 +852,7 @@
     },
     {
       "path": "assets/mobile-loading-v1/ocean-panorama.webp",
-      "bytes": 131572
+      "bytes": 192934
     },
     {
       "path": "assets/mobile-loading-v1/octopus-struggle-v1/body.webp",
@@ -1015,6 +1015,38 @@
       "bytes": 1604433
     },
     {
+      "path": "assets/near-v1/harbor-estuary.webp",
+      "bytes": 128322
+    },
+    {
+      "path": "assets/near-v1/harbor-sand.webp",
+      "bytes": 104594
+    },
+    {
+      "path": "assets/near-v1/harbor.webp",
+      "bytes": 127904
+    },
+    {
+      "path": "assets/near-v1/offshore-cool.webp",
+      "bytes": 108158
+    },
+    {
+      "path": "assets/near-v1/offshore-deep.webp",
+      "bytes": 72916
+    },
+    {
+      "path": "assets/near-v1/offshore.webp",
+      "bytes": 82418
+    },
+    {
+      "path": "assets/near-v1/reef-warm.webp",
+      "bytes": 105348
+    },
+    {
+      "path": "assets/near-v1/reef.webp",
+      "bytes": 118524
+    },
+    {
       "path": "assets/notebook-v2/page.webp",
       "bytes": 87074
     },
@@ -1048,7 +1080,7 @@
     },
     {
       "path": "assets/offshore-v1/breach-sea.webp",
-      "bytes": 185202
+      "bytes": 117888
     },
     {
       "path": "assets/offshore-v1/deck.webp",
@@ -1080,15 +1112,15 @@
     },
     {
       "path": "assets/reef-v1/breach-sea.webp",
-      "bytes": 203702
+      "bytes": 145562
     },
     {
       "path": "assets/reef-v1/panorama.webp",
-      "bytes": 184262
+      "bytes": 262438
     },
     {
       "path": "assets/reef-v1/shore.webp",
-      "bytes": 153964
+      "bytes": 205586
     },
     {
       "path": "assets/report-panorama-v1/harbor-estuary.webp",
@@ -1096,7 +1128,7 @@
     },
     {
       "path": "assets/report-panorama-v1/harbor-sand.webp",
-      "bytes": 166888
+      "bytes": 175660
     },
     {
       "path": "assets/report-panorama-v1/offshore-cool.webp",
@@ -1108,7 +1140,7 @@
     },
     {
       "path": "assets/report-panorama-v1/reef-warm.webp",
-      "bytes": 194432
+      "bytes": 234042
     },
     {
       "path": "assets/report-shore-v1/harbor-estuary.webp",
@@ -1116,7 +1148,7 @@
     },
     {
       "path": "assets/report-shore-v1/harbor-sand.webp",
-      "bytes": 157506
+      "bytes": 159450
     },
     {
       "path": "assets/report-shore-v1/offshore-cool.webp",
@@ -1128,7 +1160,7 @@
     },
     {
       "path": "assets/report-shore-v1/reef-warm.webp",
-      "bytes": 154966
+      "bytes": 168840
     },
     {
       "path": "assets/second-round-v1/crank.webp",
