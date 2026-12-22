@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T15:25:44.801Z",
-  "bytes": 155109560,
+  "generatedAt": "2026-12-22T16:51:26.611Z",
+  "bytes": 155188638,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -1313,6 +1313,10 @@
     {
       "path": "assets/ui-sheets-v1/mimi.webp",
       "bytes": 173908
+    },
+    {
+      "path": "assets/ui-sheets-v1/perks.webp",
+      "bytes": 79078
     },
     {
       "path": "assets/ui-sheets-v1/stamps.webp",
