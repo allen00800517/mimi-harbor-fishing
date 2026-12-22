@@ -8,7 +8,7 @@ import {FIRST_VISIT_KEY} from './first-visit.mjs';
 // The three lists are the order used inside a code: only ever ADD AT THE END, or older codes would be read wrongly.
 export const CODE_SPECIES=['aji','saba','octopus','madai','flounder','squid','puffer','tuna','mahi','ray','hammerhead','oarfish','kasago','kawahagi','ishidai','iwashi','katsuo','buri','kurodai','kijihata','tachiuo','suzuki','isaki','sawara','shirogisu','dorome','shiromebaru','ainame','kanpachi','shimaaji','bora','umitanago','utsubo','lionfish','aoriika','kouika','tobiuo','sailfish','sunfish','kinmedai','sajori','anago','managatsuo','shiroguchi','goatfish','rabbitfish','clownfish','bluetang','moorish','butterflyfish','damselfish','batfish','sanma','cobia','albacore','swordfish','blueshark','threadfish','anglerfish','chimaera','unagi'];
 export const CODE_MISSIONS=['M01','M02','M03','D01','D02','D03','T01','T02','T03'];
-export const CODE_SCENES=['intro','reef','first-top','offshore','buddy'];
+export const CODE_SCENES=['intro','reef','first-top','offshore','buddy','voyage'];
 export const CODE_JUNK=['boot','can','umbrella','bottle','cat','gold'];
 export const SAVE_KEY='cherry-normal-mode-v1',COPIED_KEY='cherry-save-code-copied-v1',BEFORE_KEY='cherry-save-before-restore-v1',REMIND_EVERY=10;
 const PREFIX='MIMI2',AZ='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz',CHARS=[0,2,3,5,6,7,9,10,11];
