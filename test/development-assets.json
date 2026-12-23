@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T16:18:28.448Z",
-  "bytes": 227986980,
+  "generatedAt": "2026-12-23T16:46:22.176Z",
+  "bytes": 229258960,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -1187,6 +1187,10 @@
       "bytes": 2282101
     },
     {
+      "path": "assets/music-v1/her-theme.mp3",
+      "bytes": 1387250
+    },
+    {
       "path": "assets/music-v1/shop-theme.mp3",
       "bytes": 1442421
     },
@@ -1685,18 +1689,6 @@
     {
       "path": "materials/cast-study-wide-v4-crisp/native-cast.mp4",
       "bytes": 66064
-    },
-    {
-      "path": "materials/reef-v1/future/buri.webp",
-      "bytes": 38242
-    },
-    {
-      "path": "materials/reef-v1/future/iwashi.webp",
-      "bytes": 37476
-    },
-    {
-      "path": "materials/reef-v1/future/katsuo.webp",
-      "bytes": 39552
     },
     {
       "path": "materials/story-conflict-v2/B-retort.webp",
