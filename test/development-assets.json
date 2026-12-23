@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T14:20:08.285Z",
-  "bytes": 228228284,
+  "generatedAt": "2026-12-23T14:40:27.785Z",
+  "bytes": 228227608,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -1560,7 +1560,7 @@
     },
     {
       "path": "assets/shop-ui-v1/pano-v1/abyss.webp",
-      "bytes": 64406
+      "bytes": 64424
     },
     {
       "path": "assets/shop-ui-v1/pano-v1/boat.webp",
@@ -1576,11 +1576,11 @@
     },
     {
       "path": "assets/shop-ui-v1/pano-v1/home.webp",
-      "bytes": 189668
+      "bytes": 189152
     },
     {
       "path": "assets/shop-ui-v1/pano-v1/ice.webp",
-      "bytes": 96240
+      "bytes": 96248
     },
     {
       "path": "assets/shop-ui-v1/pano-v1/mist-dusk.webp",
@@ -1596,7 +1596,7 @@
     },
     {
       "path": "assets/shop-ui-v1/pano-v1/stream.webp",
-      "bytes": 234242
+      "bytes": 234056
     },
     {
       "path": "assets/shop-ui-v1/signs/board-glow.webp",
