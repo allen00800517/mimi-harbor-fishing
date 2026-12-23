@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T13:38:18.408Z",
-  "bytes": 228691812,
+  "generatedAt": "2026-12-23T14:20:08.285Z",
+  "bytes": 228228284,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -1531,18 +1531,6 @@
       "bytes": 19378
     },
     {
-      "path": "assets/shop-ui-v1/chart-v3/map-home-v8.webp",
-      "bytes": 376502
-    },
-    {
-      "path": "assets/shop-ui-v1/chart-v3/map-voyage.webp",
-      "bytes": 189428
-    },
-    {
-      "path": "assets/shop-ui-v1/chart-v3/note.webp",
-      "bytes": 36166
-    },
-    {
       "path": "assets/shop-ui-v1/chart-v3/photo-frame.webp",
       "bytes": 19050
     },
@@ -1575,24 +1563,40 @@
       "bytes": 64406
     },
     {
+      "path": "assets/shop-ui-v1/pano-v1/boat.webp",
+      "bytes": 13700
+    },
+    {
       "path": "assets/shop-ui-v1/pano-v1/coral.webp",
-      "bytes": 108034
+      "bytes": 103004
     },
     {
       "path": "assets/shop-ui-v1/pano-v1/dusk.webp",
-      "bytes": 81242
+      "bytes": 81412
     },
     {
       "path": "assets/shop-ui-v1/pano-v1/home.webp",
-      "bytes": 190702
+      "bytes": 189668
     },
     {
       "path": "assets/shop-ui-v1/pano-v1/ice.webp",
-      "bytes": 96224
+      "bytes": 96240
+    },
+    {
+      "path": "assets/shop-ui-v1/pano-v1/mist-dusk.webp",
+      "bytes": 45198
+    },
+    {
+      "path": "assets/shop-ui-v1/pano-v1/mist-night.webp",
+      "bytes": 51822
+    },
+    {
+      "path": "assets/shop-ui-v1/pano-v1/mist.webp",
+      "bytes": 49990
     },
     {
       "path": "assets/shop-ui-v1/pano-v1/stream.webp",
-      "bytes": 250506
+      "bytes": 234242
     },
     {
       "path": "assets/shop-ui-v1/signs/board-glow.webp",
