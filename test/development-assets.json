@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T05:44:14.970Z",
-  "bytes": 227756318,
+  "generatedAt": "2026-12-23T07:19:55.244Z",
+  "bytes": 227762318,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -1531,8 +1531,8 @@
       "bytes": 19378
     },
     {
-      "path": "assets/shop-ui-v1/chart-v3/map-home-v4.webp",
-      "bytes": 236242
+      "path": "assets/shop-ui-v1/chart-v3/map-home-v5.webp",
+      "bytes": 238164
     },
     {
       "path": "assets/shop-ui-v1/chart-v3/map-voyage.webp",
@@ -1549,6 +1549,10 @@
     {
       "path": "assets/shop-ui-v1/chart-v3/pin.webp",
       "bytes": 6904
+    },
+    {
+      "path": "assets/shop-ui-v1/chart-v3/slip.webp",
+      "bytes": 4078
     },
     {
       "path": "assets/shop-ui-v1/hub-v2.webp",
