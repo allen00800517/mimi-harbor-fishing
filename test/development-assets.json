@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T17:53:12.773Z",
-  "bytes": 230046813,
+  "generatedAt": "2026-12-23T18:36:00.361Z",
+  "bytes": 230803033,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -585,38 +585,6 @@
     {
       "path": "assets/heroine-poses-v2.png",
       "bytes": 1123764
-    },
-    {
-      "path": "assets/icons-v1/catch-count.svg",
-      "bytes": 333
-    },
-    {
-      "path": "assets/icons-v1/collection-complete.svg",
-      "bytes": 350
-    },
-    {
-      "path": "assets/icons-v1/discovery.svg",
-      "bytes": 293
-    },
-    {
-      "path": "assets/icons-v1/notebook.svg",
-      "bytes": 359
-    },
-    {
-      "path": "assets/icons-v1/rare.svg",
-      "bytes": 305
-    },
-    {
-      "path": "assets/icons-v1/recipe.svg",
-      "bytes": 356
-    },
-    {
-      "path": "assets/icons-v1/ruler.svg",
-      "bytes": 291
-    },
-    {
-      "path": "assets/icons-v1/unknown.svg",
-      "bytes": 349
     },
     {
       "path": "assets/iphone/Bezel.png",
@@ -1487,12 +1455,36 @@
       "bytes": 131762
     },
     {
+      "path": "assets/shop-scenes-v1/7A.webp",
+      "bytes": 143142
+    },
+    {
       "path": "assets/shop-scenes-v1/7B.webp",
       "bytes": 76380
     },
     {
+      "path": "assets/shop-scenes-v1/7C.webp",
+      "bytes": 129840
+    },
+    {
+      "path": "assets/shop-scenes-v1/7D.webp",
+      "bytes": 108072
+    },
+    {
+      "path": "assets/shop-scenes-v1/7E.webp",
+      "bytes": 125292
+    },
+    {
+      "path": "assets/shop-scenes-v1/7F.webp",
+      "bytes": 165024
+    },
+    {
       "path": "assets/shop-scenes-v1/7G.webp",
-      "bytes": 161698
+      "bytes": 176702
+    },
+    {
+      "path": "assets/shop-scenes-v1/7H.webp",
+      "bytes": 72482
     },
     {
       "path": "assets/shop-scenes-v1/boss-portrait.webp",
