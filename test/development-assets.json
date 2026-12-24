@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T18:36:00.361Z",
-  "bytes": 230803033,
+  "generatedAt": "2026-12-24T12:06:55.678Z",
+  "bytes": 230800681,
   "files": [
     {
       "path": "assets/android/Keyboard.png",
@@ -1280,7 +1280,7 @@
     },
     {
       "path": "assets/points-v1/abyss-shore.webp",
-      "bytes": 83086
+      "bytes": 80734
     },
     {
       "path": "assets/points-v1/coral-breach.webp",
